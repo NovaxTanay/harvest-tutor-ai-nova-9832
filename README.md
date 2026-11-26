@@ -1,4 +1,5 @@
 # Harvest Tutor 🌾
+GSPDSG
 
 AI-powered crop disease diagnosis and treatment advisor designed for farmers. Features voice-first interface with multilingual support.
 
